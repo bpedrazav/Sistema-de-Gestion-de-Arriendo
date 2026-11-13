@@ -23,6 +23,38 @@ Aplicación de escritorio desarrollada en Python para la administración integra
 
 ---
 
+## 📁 Estructura del Proyecto
+
+El código fuente está estructurado de manera modular siguiendo una separación de responsabilidades clara:
+
+```text
+.
+├── base_datos/               # Configuración de base de datos y sesión ORM
+│   ├── __init__.py
+│   └── conexion.py           # Conexión SQLite y SessionLocal de SQLAlchemy
+├── fabricas/                 # Implementación del patrón creacional Factory Method
+│   └── __init__.py           # Fábricas para creación desacoplada de equipamiento
+├── interfaz/                 # Capa de presentación visual (GUI con Tkinter)
+│   ├── __init__.py
+│   └── vistas/               # Ventanas, formularios y componentes de la UI
+│       └── __init__.py
+├── modelos/                  # Entidades y modelos del ORM (SQLAlchemy)
+│   └── __init__.py           # Modelos: Categoria, Equipo, Cliente, Arriendo
+├── nucleo/                   # Lógica central transversal, configuración y excepciones
+│   ├── __init__.py
+│   ├── configuracion.py      # Parámetros y constantes globales del sistema
+│   └── excepciones.py        # Excepciones de negocio personalizadas
+├── reportes/                 # Generación y renderizado de gráficos estadísticos
+│   └── __init__.py           # Módulos para reportes con Matplotlib
+├── servicios/                # Capa de servicios y reglas de negocio
+│   └── __init__.py           # Control transaccional de stock, arriendos y validaciones
+├── main.py                   # Punto de entrada principal de la aplicación
+├── requirements.txt          # Dependencias y librerías del proyecto
+└── README.md                 # Documentación del proyecto
+```
+
+---
+
 ## 🧱 Modelo de Datos
 
 El sistema implementa las siguientes entidades principales mediante SQLAlchemy ORM:
