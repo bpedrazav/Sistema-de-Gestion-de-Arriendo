@@ -1,7 +1,7 @@
-class ErrorNegocio(Exception):
+class ErrorNegocio(Exception): #se crean las excepciones para q esten personalizadas despues
     pass
 
-class StockInsuficienteError(ErrorNegocio):
+class StockInsuficienteError(ErrorNegocio): #y no crashee el programa epico
     pass
 
 class ArriendoYaDevueltoError(ErrorNegocio):    

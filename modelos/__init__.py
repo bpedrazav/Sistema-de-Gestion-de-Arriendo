@@ -51,7 +51,7 @@ class Arriendo(Base):
     equipo_id: Mapped[int] = mapped_column(ForeignKey("equipos.id"), nullable=False)
     cliente_id: Mapped[int] = mapped_column(ForeignKey("clientes.id"), nullable=False)
     fecha_inicio: Mapped[date] = mapped_column(Date, nullable= False, default=date.today)
-    fecha_fin_prevista: Mapped[date] = mapped_column(Date, nullable= False, default=date.today)
+    fecha_fin_prevista: Mapped[date] = mapped_column(Date, nullable= False, default=date.today) #esta default como hoy
     cantidad: Mapped[int] = mapped_column(Integer, nullable= False)
     estado: Mapped[str] = mapped_column(String(20), nullable= False, default="ACTIVO")
 
