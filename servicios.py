@@ -1,8 +1,9 @@
 from datetime import date
-from base_datos.conexion import obtenerSesion
+from sqlalchemy.orm import joinedload
+from conexion import obtenerSesion
 from modelos import Categoria, Equipos, Clientes, Arriendo
-from fabricas.equipos import FabricaEquipos
-from nucleo.excepciones import StockInsuficienteError, ArriendoYaDevueltoError, EntidadNoEncontradaError, ValidacionError
+from fabricas import FabricaEquipos
+from excepciones import StockInsuficienteError, ArriendoYaDevueltoError, EntidadNoEncontradaError, ValidacionError
 
 
 class ServicioSistema:

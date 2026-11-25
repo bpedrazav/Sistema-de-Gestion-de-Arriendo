@@ -1,4 +1,4 @@
-from base_datos.conexion import iniciarDB
+from conexion import iniciarDB
 
 
 if __name__ == "__main__":

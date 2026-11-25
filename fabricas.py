@@ -1,5 +1,5 @@
 from modelos import Equipos
-from nucleo.excepciones import ValidacionError
+from excepciones import ValidacionError
 
 
 class CreadorEquipo:

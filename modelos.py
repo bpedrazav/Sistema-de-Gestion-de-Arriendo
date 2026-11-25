@@ -2,7 +2,7 @@ import enum
 from datetime import date, datetime
 from sqlalchemy import Column, Integer, String, Float, Date, DateTime, ForeignKey, Enum as SqlEnum, CheckConstraint
 from sqlalchemy.orm import relationship, Mapped, mapped_column
-from base_datos.conexion import Base
+from conexion import Base
 
 
 class Categoria(Base):
