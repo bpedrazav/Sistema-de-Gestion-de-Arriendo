@@ -39,7 +39,7 @@ def grafico_equipos_mas_arrendados():
             print("no hay nada para graficar")
             return
 
-        conteo = {}
+        conteo = {} #para poder ordenarlo mejor
 
         for ar in arriendos:
             equipo = ar.equipo.nombre # aca es el nombre del equipo
