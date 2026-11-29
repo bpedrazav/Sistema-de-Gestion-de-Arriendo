@@ -143,6 +143,15 @@ python main.py
 
 ---
 
+## 📚 Fuentes Consultadas
+
+- **Tkinter:** Documentación oficial de Python (`tkinter`, `ttk`, `Treeview`, `Notebook`, `messagebox`) — https://docs.python.org/3/library/tkinter.html
+- **Matplotlib:** Documentación oficial (`pyplot`, gráficos de barras) — https://matplotlib.org/stable/tutorials/index.html
+- **Factory Method:** Refactoring.Guru (Patrón Factory Method en Python) — https://refactoring.guru/es/design-patterns/factory-method/python/example
+- **SQLAlchemy ORM:** Documentación oficial de SQLAlchemy 2.0 — https://docs.sqlalchemy.org/en/20/orm/
+
+---
+
 ## 👥 Integrante
 
 - Benjamin Pedraza V.

@@ -1,6 +1,8 @@
 from conexion import iniciarDB
+from interfaz import VentanaPrincipal
 
 
 if __name__ == "__main__":
-    print("andando")
-    iniciarDB() #inicia todo el proceso
+    iniciarDB()
+    app = VentanaPrincipal()
+    app.mainloop()
